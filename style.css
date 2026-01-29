@@ -11,19 +11,19 @@ body{
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #eb4034;
+    background: #eb4334;
 }
 
 .container{
     position: relative;
     width: 600px;
     height: 800px;
-    background: #fff;
+    background: #ffffff;
     padding: 28px 32px;
     overflow: hidden;
     border-radius: 18px;
     font-family: 'Comfortaa', sans-serif;
-    transition: 0.6s ease-out;
+    transition: 1.5s ease-in;
 }
 
 .headers{
@@ -32,6 +32,7 @@ body{
     display: flex;
     align-items: center;
     justify-content: space-between;
+    transition: 1.5s ease-in;
 }
 
 .headers button{
@@ -52,6 +53,7 @@ body{
     padding: 12px 0;
     font-size: 18px;
     color: #06283D;
+    transition: 1.5s ease-in;
 }
 
 .sabakarp-description{
@@ -61,12 +63,13 @@ body{
     padding: 12px 0;
     font-size: 18px;
     color: #06283D;
+    transition: 1.5s ease-in;
 }
 
 .about-image {
     border-radius: 10px;
     overflow: hidden;
-    border: 2px solid var(--pure-white);
+    border: 2px solid #fff;
 }
 
 .about-image img {
@@ -80,15 +83,6 @@ body{
 .about-image:hover img {
     transform: scale(1.05);
     filter: none;
-}
-
-.end{
-    cursor: text;
-    width: 100%;
-    height: 100%;
-    padding: 12px 0;
-    font-size: 18px;
-    color: #06283D;
 }
 
 .specifications{
