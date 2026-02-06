@@ -93,3 +93,12 @@ body{
     font-size: 18px;
     color: #06283D;
 }
+
+.currentproject{
+    cursor: text;
+    width: 100%;
+    height: 100%;
+    padding: 12px 0;
+    font-size: 18px;
+    color: #06283D;
+}
